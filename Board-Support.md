@@ -16,26 +16,32 @@ Todo
 
 # Luckfox Lyra Plus
 Supported
+
 Plug and Play: [Waveshare Pi Pico SX1262 LoRa Hat](http://waveshare.com/wiki/Pico-LoRa-SX1262)
 
 # Luckfox Lyra Ultra W
 Supported
+
 Plug and Play: [wehooper4 'Luckfox Ultra' Hat](https://github.com/wehooper4/Meshtastic-Hardware/tree/main/Luckfox%20Ultra%20Hat)
 
 # Luckfox Lyra Zero W
 WIP
+
 Standard 'Pi Hat' interface
 
 # ForLinx OK3506-S12
 WIP
+
 Standard 'Pi Hat' interface
 
 # Luckfox Pico Max
 WIP
+
 Todo: enable support for Waveshare Pi Pico Hat.
 
 # Luckfox Pico Mini
 Supported
+
 Plug and Play: [femtofox](https://github.com/femtofox/femtofox)
 
 # OnionIOT Omega4
