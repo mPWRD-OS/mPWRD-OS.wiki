@@ -1,0 +1,2 @@
+# luckfox-pico-mini
+
