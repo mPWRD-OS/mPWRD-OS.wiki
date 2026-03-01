@@ -10,3 +10,23 @@
 | RV1103B  | 🧅 OnionIOT Omega4       | Todo   |
 | BCM2711  | 🍓 Raspberry Pi (64-bit) | WIP    |
 | UEFI     | 🖥️ Generic x86_64 UEFI   | Dev    |
+
+# EByte ECB41-PGE1N2-N
+
+# Luckfox Lyra Plus
+
+# Luckfox Lyra Ultra W
+
+# Luckfox Lyra Zero W
+
+# ForLinx OK3506-S12
+
+# Luckfox Pico Max
+
+# Luckfox Pico Mini
+
+# OnionIOT Omega4
+
+# Raspberry Pi (64-bit)
+
+# Generic x86_64 UEFI
