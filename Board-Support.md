@@ -1,6 +1,6 @@
 | Chipset  | Board                    | Status    |
 | -------- | ------------------------ | --------- |
-| RK3506G  | 🛜 EByte ECB41-PGE1N2-N  | Todo      |
+| RK3506G  | 🛜 EByte ECB41-PGE       | WIP       |
 | RK3506G  | 🦊 Luckfox Lyra Plus     | Supported |
 | RK3506B  | 🦊 Luckfox Lyra Ultra W  | Supported |
 | RK3506B  | 🦊 Luckfox Lyra Zero W   | WIP       |
@@ -8,10 +8,10 @@
 | RV1106G  | 🦊 Luckfox Pico Max      | WIP       |
 | RV1103G  | 🦊 Luckfox Pico Mini     | Supported |
 | RV1103B  | 🧅 OnionIOT Omega4       | Todo      |
-| BCM2711  | 🍓 Raspberry Pi (64-bit) | WIP       |
+| BCM2711  | 🍓 Raspberry Pi (64-bit) | Supported |
 | UEFI     | 🖥️ Generic x86_64 UEFI   | Dev       |
 
-# EByte ECB41-PGE1N2-N
+# EByte ECB41-PGE
 Todo
 
 # Luckfox Lyra Plus
@@ -48,7 +48,7 @@ Plug and Play: [femtofox](https://github.com/femtofox/femtofox)
 Todo (Pending hardware release)
 
 # Raspberry Pi (64-bit)
-WIP (Investigate HAT+ in Armbian)
+Supported; HAT+ autoconf
 
 # Generic x86_64 UEFI
 Only used for Development/Testing.
