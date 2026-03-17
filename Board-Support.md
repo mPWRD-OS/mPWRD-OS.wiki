@@ -12,7 +12,7 @@
 | UEFI     | 🖥️ Generic x86_64 UEFI   | Dev       |
 
 # EByte ECB41-PGE
-Todo
+WIP
 
 # Luckfox Lyra Plus
 Supported
