@@ -31,6 +31,15 @@ brew install rkdeveloptool
 🤪
 ```
 
+## Connect Device
+
+Connect & Boot your Board into Maskrom mode. Usually there is a button to hold for 5 seconds during boot else check your manufactures website.
+
+List attached devices
+```
+rkdeveloptool ld
+```
+
 ## Erase Flash
 
 ```sh
