@@ -19,9 +19,9 @@ brew install rkdeveloptool
 ### Windows
 
 Download:
-[RockChip Drivers](https://wiki.luckfox.com/assets/files/DriverAssitant_v5.13-3cf0b96b204685e5742c99ab00d204f9.zip)
+[RockChip Drivers](https://github.com/mPWRD-OS/rockchip-tools/raw/refs/heads/main/bin/windows/DriverAssitant_v5.13-3cf0b96b204685e5742c99ab00d204f9.zip)
 |
-[RKDevTool](https://wiki.luckfox.com/assets/files/RKDevTool_Release_v3.31-a046c37740ea2e7801b634eeecbac9dd.zip)
+[RKDevTool](https://github.com/mPWRD-OS/rockchip-tools/raw/refs/heads/main/bin/windows/RKDevTool_Release_v3.31-a046c37740ea2e7801b634eeecbac9dd-English.zip)
 
 ## Connect Device
 
