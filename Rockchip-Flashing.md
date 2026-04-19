@@ -1,5 +1,3 @@
-# Rockchip-Specific
-
 ## Install RKDevelopTool
 
 ### Linux (Debian/Ubuntu)
