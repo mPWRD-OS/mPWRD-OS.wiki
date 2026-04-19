@@ -42,7 +42,7 @@ Standard 'Pi Hat' interface
 # Luckfox Lyra Plus
 Also supports Luckfox Lyra (non-Plus)
 > [!WARNING]
-> Luckfox Lyra **B** has onboard NAND-flash that must be erased before mPWRD-OS can be used.
+> Luckfox Lyra **Plus** and Luckfox Lyra **B** have onboard NAND-flash that must be erased before mPWRD-OS can be used.
 >
 > Follow the "Erase Flash" instructions in [Rockchip Flashing](../Rockchip-Flashing).
 
