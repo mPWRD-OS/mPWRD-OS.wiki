@@ -32,6 +32,6 @@ Supported Boards:
    | ------------ | ------------- |
    | armbiansetup | `armbian1234` |
 
-3. Navigate to https://10.42.0.1:8080 -- follow the instructions on-screen.
+3. Navigate to http://10.42.0.1:8080 -- follow the instructions on-screen.
 ![armbian-web-config](https://raw.githubusercontent.com/Grippy98/armbian-web-config/master/screenshots/step1.png)
 4. Connect to your board via SSH.
