@@ -84,7 +84,7 @@ Plug and Play: [femtofox](https://github.com/femtofox/femtofox)
 | 🚧 Todo      | Ethernet (SSH) |
 
 # Generic x86_64 UEFI
-| Status       | Setup method         |
+| Status       | Setup methods        |
 | ------------ | -------------------- |
 | 🤓 Dev       | SSH, VM Console, etc |
 
