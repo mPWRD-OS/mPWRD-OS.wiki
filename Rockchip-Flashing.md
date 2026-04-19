@@ -2,22 +2,15 @@
 
 ## Install RKDevelopTool
 
-### Linux (Debian-based)
-
-Install prereqs
+### Linux (Debian/Ubuntu)
 ```sh
 sudo apt-get update
-sudo apt-get install -y build-essential git wget
-sudo apt-get install -y libudev-dev libusb-1.0-0-dev dh-autoreconf pkg-config libusb-1.0
+sudo apt-get install rkdeveloptool
 ```
 
-Download & Compile `rkdeveloptool`
+### Linux (Fedora)
 ```sh
-git clone https://github.com/rockchip-linux/rkdeveloptool
-cd rkdeveloptool
-autoreconf -i
-./configure
-make -j $(nproc)
+sudo dnf install rkdeveloptool
 ```
 
 ### MacOS
