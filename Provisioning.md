@@ -27,7 +27,7 @@ Supported Boards:
 1. Flash SD Card, Power on the board.
 2. Use a WiFi-enable device to connect to the `armbiansetup` network.
 
-   | SSID         | Password      |
+   | 🛜 SSID      | 🔑 Password   |
    | ------------ | ------------- |
    | armbiansetup | `armbian1234` |
 
