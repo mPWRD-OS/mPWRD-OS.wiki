@@ -20,9 +20,11 @@ brew install rkdeveloptool
 ```
 
 ### Windows
-```
-🤪
-```
+
+Download:
+[RockChip Drivers](https://wiki.luckfox.com/assets/files/DriverAssitant_v5.13-3cf0b96b204685e5742c99ab00d204f9.zip)
+|
+[RKDevTool](https://wiki.luckfox.com/assets/files/RKDevTool_Release_v3.31-a046c37740ea2e7801b634eeecbac9dd.zip)
 
 ## Connect Device
 
@@ -41,4 +43,4 @@ sudo rkdeveloptool ef
 
 ## Flash to eMMC
 
-Todo
+Coming soon™️
