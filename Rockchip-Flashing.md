@@ -35,11 +35,13 @@ rkdeveloptool ld
 ```
 
 ## Erase Flash
+Necessary on boards that come pre-flashed from the factory.
 
 ```sh
 sudo rkdeveloptool ef
 ```
 
 ## Flash to eMMC
+Only necessary / supported on *Luckfox Lyra Ultra*
 
 Coming soon™️
