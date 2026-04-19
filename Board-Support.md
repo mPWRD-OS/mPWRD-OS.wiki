@@ -25,7 +25,7 @@ Supported Raspberry Pi models:
 
 Not Supported: Pi 1, Pi Zero 1, Pi 2
 
-HAT+ autoconf
+Plug and Play: HAT+ autoconf
 
 # EByte ECB41-PGE
 | Status       | Setup method   |
