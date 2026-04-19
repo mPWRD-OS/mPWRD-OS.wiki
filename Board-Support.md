@@ -1,15 +1,15 @@
-| Chipset  | Board                    | Status    |
-| -------- | ------------------------ | --------- |
-| RK3506G  | 🛜 EByte ECB41-PGE       | Supported |
-| RK3506G  | 🦊 Luckfox Lyra Plus     | Supported |
-| RK3506B  | 🦊 Luckfox Lyra Ultra W  | Supported |
-| RK3506B  | 🦊 Luckfox Lyra Zero W   | Supported |
-| RK3506J  | 🐈 ForLinx OK3506-S12    | Supported |
-| RV1106G  | 🦊 Luckfox Pico Max      | WIP       |
-| RV1103G  | 🦊 Luckfox Pico Mini     | Supported |
-| RV1103B  | 🧅 OnionIOT Omega4       | Todo      |
-| BCM2711  | 🍓 Raspberry Pi (64-bit) | Supported |
-| UEFI     | 🖥️ Generic x86_64 UEFI   | Dev       |
+| Chipset  | Board                    | Status    | `meshtasticd` status |
+| -------- | ------------------------ | --------- | -------------------- |
+| BCM2711  | 🍓 Raspberry Pi (64-bit) | Supported | ✅ `beta`            |
+| RK3506G  | 🛜 EByte ECB41-PGE       | Supported | 🧪 `alpha`           |
+| RK3506G  | 🦊 Luckfox Lyra Plus     | Supported | 🧪 `alpha`           |
+| RK3506B  | 🦊 Luckfox Lyra Ultra W  | Supported | 🧪 `alpha`           |
+| RK3506B  | 🦊 Luckfox Lyra Zero W   | Supported | 🧪 `alpha`           |
+| RK3506J  | 🐈 ForLinx OK3506-S12    | Supported | 🧪 `alpha`           |
+| RV1106G  | 🦊 Luckfox Pico Max      | Supported | 🚧 `daily`           |
+| RV1103G  | 🦊🤏 Luckfox Pico Mini   | Supported | ✅ `beta`            |
+| RV1103B  | 🧅 OnionIOT Omega4       | Todo      |                      |
+| UEFI     | 🖥️ Generic x86_64 UEFI   | Dev       | ✅ `beta`            |
 
 # EByte ECB41-PGE
 Supported
@@ -37,9 +37,9 @@ Supported
 Standard 'Pi Hat' interface
 
 # Luckfox Pico Max
-WIP
+Supported
 
-Todo: Enable support for Waveshare Pi Pico Hat.
+Plug and Play: [Waveshare Pi Pico SX1262 LoRa Hat](http://waveshare.com/wiki/Pico-LoRa-SX1262)
 
 # Luckfox Pico Mini
 Supported
