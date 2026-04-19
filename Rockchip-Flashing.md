@@ -4,7 +4,6 @@
 
 ### Linux (Debian/Ubuntu)
 ```sh
-sudo apt-get update
 sudo apt-get install rkdeveloptool
 ```
 
