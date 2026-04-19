@@ -28,6 +28,11 @@ Not Supported: Pi 1, Pi Zero 1, Pi 2
 Plug and Play: HAT+ autoconf
 
 # EByte ECB41-PGE
+> [!WARNING]
+> This board has onboard NAND-flash that must be erased before mPWRD-OS can be used.
+>
+> Follow the "Erase Flash" instructions in [Rockchip Flashing](../Rockchip-Flashing).
+
 | Status       | Setup method   |
 | ------------ | -------------- |
 | ✅ Supported | Ethernet (SSH) |
@@ -35,6 +40,11 @@ Plug and Play: HAT+ autoconf
 Standard 'Pi Hat' interface
 
 # Luckfox Lyra Plus
+> [!WARNING]
+> This board has onboard NAND-flash that must be erased before mPWRD-OS can be used.
+>
+> Follow the "Erase Flash" instructions in [Rockchip Flashing](../Rockchip-Flashing).
+
 | Status       | Setup method   |
 | ------------ | -------------- |
 | ✅ Supported | Ethernet (SSH) |
@@ -51,6 +61,11 @@ Plug and Play: [Waveshare Pi Pico SX1262 LoRa Hat](http://waveshare.com/wiki/Pic
 Plug and Play: [wehooper4 'Luckfox Ultra' Hat](https://github.com/wehooper4/Meshtastic-Hardware/tree/main/Luckfox%20Ultra%20Hat)
 
 # Luckfox Lyra Zero W
+> [!WARNING]
+> This board has onboard NAND-flash that must be erased before mPWRD-OS can be used.
+>
+> Follow the "Erase Flash" instructions in [Rockchip Flashing](../Rockchip-Flashing).
+
 | Status       | Setup methods             |
 | ------------ | ------------------------- |
 | ✅ Supported | WiFi (armbian-web-config) |
@@ -58,6 +73,10 @@ Plug and Play: [wehooper4 'Luckfox Ultra' Hat](https://github.com/wehooper4/Mesh
 Standard 'Pi Hat' interface
 
 # ForLinx OK3506-S12
+> [!WARNING]
+> This board has onboard NAND-flash that must be erased before mPWRD-OS can be used.
+>
+> Follow the "Erase Flash" instructions in [Rockchip Flashing](../Rockchip-Flashing).
 | Status       | Setup method   |
 | ------------ | -------------- |
 | ✅ Supported | Ethernet (SSH) |
@@ -65,6 +84,11 @@ Standard 'Pi Hat' interface
 Standard 'Pi Hat' interface
 
 # Luckfox Pico Max
+> [!WARNING]
+> This board has onboard NAND-flash that must be erased before mPWRD-OS can be used.
+>
+> Follow the "Erase Flash" instructions in [Rockchip Flashing](../Rockchip-Flashing).
+
 | Status       | Setup method   |
 | ------------ | -------------- |
 | ✅ Supported | Ethernet (SSH) |
@@ -72,6 +96,10 @@ Standard 'Pi Hat' interface
 Plug and Play: [Waveshare Pi Pico SX1262 LoRa Hat](http://waveshare.com/wiki/Pico-LoRa-SX1262)
 
 # Luckfox Pico Mini
+> [!WARNING]
+> Luckfox Pico Mini **A** has onboard NAND-flash that must be erased before mPWRD-OS can be used.
+>
+> Follow the "Erase Flash" instructions in [Rockchip Flashing](../Rockchip-Flashing).
 | Status       | Setup method   |
 | ------------ | -------------- |
 | ✅ Supported | Ethernet (SSH) |
