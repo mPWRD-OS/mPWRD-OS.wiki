@@ -11,6 +11,11 @@
 | RV1103B  | 🧅 OnionIOT Omega4       | Todo      |                      |
 | UEFI     | 🖥️ Generic x86_64 UEFI   | Dev       | ✅ `beta`            |
 
+# Raspberry Pi (64-bit)
+Supported
+
+HAT+ autoconf
+
 # EByte ECB41-PGE
 Supported
 
@@ -48,11 +53,6 @@ Plug and Play: [femtofox](https://github.com/femtofox/femtofox)
 
 # OnionIOT Omega4
 Todo (Pending hardware release)
-
-# Raspberry Pi (64-bit)
-Supported
-
-HAT+ autoconf
 
 # Generic x86_64 UEFI
 Only used for Development/Testing.
