@@ -12,7 +12,9 @@
 | UEFI     | 🖥️ Generic x86_64 UEFI   | Dev       | ✅ `beta`            |
 
 # Raspberry Pi (64-bit)
-Supported
+| Status       | Setup methods                             |
+| ------------ | ----------------------------------------- |
+| ✅ Supported | Ethernet (SSH), BLE via [Meshtastic Flasher](https://flasher.meshtastic.org/) |
 
 HAT+ autoconf
 
