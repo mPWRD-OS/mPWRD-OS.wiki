@@ -16,6 +16,15 @@
 | ------------ | ----------------------------------------- |
 | ✅ Supported | Ethernet (SSH), BLE via [Meshtastic Flasher](https://flasher.meshtastic.org/) |
 
+Although the images are labeled "Rpi4b", they are compatible with all 64-bit Raspberry Pi models.
+
+Supported Raspberry Pi models:
+- 3, Zero 2, CM3
+- 4, Pi400, CM4
+- 5, Pi500, CM5
+
+Not Supported: Pi 1, Pi Zero 1, Pi 2
+
 HAT+ autoconf
 
 # EByte ECB41-PGE
