@@ -17,43 +17,65 @@ Supported
 HAT+ autoconf
 
 # EByte ECB41-PGE
-Supported
+| Status       | Setup method   |
+| ------------ | -------------- |
+| ✅ Supported | Ethernet (SSH) |
 
 Standard 'Pi Hat' interface
 
 # Luckfox Lyra Plus
-Supported
+| Status       | Setup method   |
+| ------------ | -------------- |
+| ✅ Supported | Ethernet (SSH) |
+
+Also supports Luckfox Lyra (non-Plus)
 
 Plug and Play: [Waveshare Pi Pico SX1262 LoRa Hat](http://waveshare.com/wiki/Pico-LoRa-SX1262)
 
 # Luckfox Lyra Ultra W
-Supported
+| Status       | Setup methods                             |
+| ------------ | ----------------------------------------- |
+| ✅ Supported | Ethernet (SSH), WiFi (armbian-web-config) |
 
 Plug and Play: [wehooper4 'Luckfox Ultra' Hat](https://github.com/wehooper4/Meshtastic-Hardware/tree/main/Luckfox%20Ultra%20Hat)
 
 # Luckfox Lyra Zero W
-Supported
+| Status       | Setup methods             |
+| ------------ | ------------------------- |
+| ✅ Supported | WiFi (armbian-web-config) |
 
 Standard 'Pi Hat' interface
 
 # ForLinx OK3506-S12
-Supported
+| Status       | Setup method   |
+| ------------ | -------------- |
+| ✅ Supported | Ethernet (SSH) |
 
 Standard 'Pi Hat' interface
 
 # Luckfox Pico Max
-Supported
+| Status       | Setup method   |
+| ------------ | -------------- |
+| ✅ Supported | Ethernet (SSH) |
 
 Plug and Play: [Waveshare Pi Pico SX1262 LoRa Hat](http://waveshare.com/wiki/Pico-LoRa-SX1262)
 
 # Luckfox Pico Mini
-Supported
+| Status       | Setup method   |
+| ------------ | -------------- |
+| ✅ Supported | Ethernet (SSH) |
 
 Plug and Play: [femtofox](https://github.com/femtofox/femtofox)
 
 # OnionIOT Omega4
-Todo (Pending hardware release)
+| Status       | Setup method   |
+| ------------ | -------------- |
+| 🚧 Todo      | Ethernet (SSH) |
 
 # Generic x86_64 UEFI
+| Status       | Setup method         |
+| ------------ | -------------------- |
+| 🤓 Dev       | SSH, VM Console, etc |
+
 Only used for Development/Testing.
 
