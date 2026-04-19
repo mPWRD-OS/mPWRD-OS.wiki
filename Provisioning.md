@@ -26,5 +26,10 @@ Supported Boards:
 ### Walkthrough
 1. Flash SD Card, Power on the board.
 2. Use a WiFi-enable device to connect to the `armbiansetup` network.
+
+   | SSID         | Password      |
+   | ------------ | ------------- |
+   | armbiansetup | `armbian1234` |
+
 3. Navigate to https://10.42.0.1:8080 -- follow the instructions on-screen.
 ![armbian-web-config](https://raw.githubusercontent.com/Grippy98/armbian-web-config/master/screenshots/step1.png)
