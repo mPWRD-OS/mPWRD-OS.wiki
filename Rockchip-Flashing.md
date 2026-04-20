@@ -33,6 +33,10 @@ rkdeveloptool ld
 ```
 
 ## Erase Flash
+> [!TIP]
+> Remove the MicroSD card before erasing.
+
+
 Necessary on boards that come pre-flashed from the factory.
 
 ```sh
