@@ -46,4 +46,14 @@ sudo rkdeveloptool ef
 ## Flash to eMMC
 Only necessary / supported on *Luckfox Lyra Ultra*
 
-Coming soon™️
+Write image to flash
+```sh
+# Example, replace .img with the image you downloaded.
+rkdeveloptool wl 0 mPWRD-OS_26.05.0-trunk_Luckfox-lyra-ultra-w_trixie_vendor_6.1.115_minimal.img
+```
+
+Optional: Reboot the device
+```sh
+rkdeveloptool rd
+```
+You can also simply remove power at this stage.
