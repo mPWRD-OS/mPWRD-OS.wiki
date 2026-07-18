@@ -1,12 +1,12 @@
 | Chipset  | Board                    | Status    | `meshtasticd` status |
 | -------- | ------------------------ | --------- | -------------------- |
 | BCM2711  | 🍓 Raspberry Pi (64-bit) | Supported | ✅ `beta`            |
-| RK3506G  | 🛜 EByte ECB41-PGE       | Supported | 🧪 `alpha`           |
-| RK3506G  | 🦊 Luckfox Lyra Plus     | Supported | 🧪 `alpha`           |
-| RK3506B  | 🦊 Luckfox Lyra Ultra W  | Supported | 🧪 `alpha`           |
-| RK3506B  | 🦊 Luckfox Lyra Zero W   | Supported | 🧪 `alpha`           |
-| RK3506J  | 🐈 ForLinx OK3506-S12    | Supported | 🧪 `alpha`           |
-| RV1106G  | 🦊 Luckfox Pico Max      | Supported | 🚧 `daily`           |
+| RK3506G  | 🛜 EByte ECB41-PGE       | Supported | ✅ `beta`            |
+| RK3506G  | 🦊 Luckfox Lyra Plus     | Supported | ✅ `beta`            |
+| RK3506B  | 🦊 Luckfox Lyra Ultra W  | Supported | ✅ `beta`            |
+| RK3506B  | 🦊 Luckfox Lyra Zero W   | Supported | ✅ `beta`            |
+| RK3506J  | 🐈 ForLinx OK3506-S12    | Supported | ✅ `beta`            |
+| RV1106G  | 🦊 Luckfox Pico Max      | Supported | ✅ `beta`            |
 | RV1103G  | 🦊🤏 Luckfox Pico Mini   | Supported | ✅ `beta`            |
 | RV1103B  | 🧅 OnionIOT Omega4       | Todo      |                      |
 | UEFI     | 🖥️ Generic x86_64 UEFI   | Dev       | ✅ `beta`            |
